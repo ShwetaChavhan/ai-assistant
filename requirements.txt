@@ -1,0 +1,5 @@
+langchain_core
+langchain_openai
+dotenv
+gradio
+bs4
